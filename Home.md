@@ -1,1 +1,1 @@
-Voir le wiki [anticpair](http://wiki.labintheair.cc/Anticip%27air)
+Voir le wiki [anticipair](http://wiki.labintheair.cc/Anticip%27air)
